@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Focus Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>🧠 Smart Focus Tracker</h1>
+
+  <div class="timer">
+    <h2 id="time">25:00</h2>
+    <p id="mode">Pomodoro Mode</p>
+  </div>
+
+  <div class="buttons">
+    <button onclick="startTimer()">Start</button>
+    <button onclick="pauseTimer()">Pause</button>
+    <button onclick="resetTimer()">Reset</button>
+  </div>
+
+  <div class="stats">
+    <p>Focus Score: <span id="score">0</span></p>
+    <p>Sessions Completed: <span id="sessions">0</span></p>
+  </div>
+
+  <div class="motivation">
+    <p id="quote">Stay focused and never give up 💪</p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
